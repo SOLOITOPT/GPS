@@ -1,0 +1,9 @@
+{
+  "projectId": "73376469",
+  "functions": {
+    "gps-ingest": {
+      "hasChanged": false,
+      "hash": "813d959788ef637c760277957829ddd198f7caf4e2d8fc3c4781a1b8e2a8bf82"
+    }
+  }
+}

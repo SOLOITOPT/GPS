@@ -1,0 +1,4 @@
+# Configuration Supabase (edge functions)
+
+[functions.gps-ingest]
+verify_jwt = false
